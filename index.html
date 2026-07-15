@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OPER - Marketplace Barang Bekas Mahasiswa</title>
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brandHijau: '#0b666a',
+                        brandHijauHover: '#074c4f',
+                        brandBiruMuda: '#35a29f',
+                        brandBiruHover: '#28807d',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- CSS Khusus untuk Animasi Gradient -->
+    <style>
+        /* Mendefinisikan keyframes untuk gerakan gradient */
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Kelas khusus untuk diterapkan pada elemen */
+        .animate-gradient {
+            background-size: 200% 200%; /* Memperbesar gradient agar bisa digerakkan */
+            animation: gradientMove 8s ease infinite; /* Durasi 8 detik, halus, tanpa henti */
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- NAVBAR / TOP LOGO -->
+    <a href="#" class="flex items-center gap-1.5 group">
+    <svg class="w-7 h-7 text-brandHijau fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <!-- Ikon O dengan Panah Sirkular -->
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm-1-13h2v4h3l-4 4-4-4h3V7z" class="hidden" />
+        <!-- Bentuk simpel representasi huruf 'o' sirkular -->
+        <path d="M6 12c0-3.31 2.69-6 6-6s6 2.69 6 6-2.69 6-6 6-6-2.69-6-6zm2 0c0 2.21 1.79 4 4 4s4-1.79 4-4-1.79-4-4-4-4 1.79-4 4z"/>
+        <path d="M10.5 7.5l1.5-1.5 1.5 1.5M13.5 16.5l-1.5 1.5-1.5-1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+    <span class="text-2xl font-bold tracking-tight text-brandHijau lowercase group-hover:opacity-85 transition">oper</span>
+</a>
+            <div class="space-x-4">
+                <a href="#katalog" class="text-sm font-medium text-slate-600 hover:text-brandHijau">Beli Barang</a>
+                <a href="#titip-jual" class="text-sm font-medium bg-brandBiruMuda text-white px-3 py-1.5 rounded-full hover:bg-brandBiruHover transition">Mau Jual?</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- [DIPERBARUI] HERO SECTION DENGAN ANIMASI GRADIENT BIRU-HIJAU -->
+    <!-- Kelas 'animate-gradient' ditambahkan di sini, dan warna dari-ke disesuaikan -->
+    <header class="bg-gradient-to-r from-cyan-400 via-emerald-400 to-cyan-400 animate-gradient text-white py-24 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <div class="flex items-center justify-center gap-2 mb-4">
+            <svg class="w-10 h-10 text-white fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 12c0-3.31 2.69-6 6-6s6 2.69 6 6-2.69 6-6 6-6-2.69-6-6zm2 0c0 2.21 1.79 4 4 4s4-1.79 4-4-1.79-4-4-4-4 1.79-4 4z"/>
+                <path d="M10.5 7.5l1.5-1.5 1.5 1.5M13.5 16.5l-1.5 1.5-1.5-1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+            <span class="text-4xl font-bold tracking-tight text-white lowercase">oper</span>
+        </div>
+            <!-- Menambahkan sedikit bayangan teks agar lebih terbaca di atas gradient cerah -->
+            <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight [text-shadow:0_2px_4px_rgba(0,0,0,0.1)]">
+                Pindahan Kos atau Cari Buku Kuliah? <br class="hidden md:inline">Gak Usah Ribet Install Aplikasi!
+            </h1>
+            <p class="text-lg md:text-xl text-emerald-50 opacity-95 mb-10 max-w-2xl mx-auto [text-shadow:0_1px_2px_rgba(0,0,0,0.1)]">
+                Marketplace barang bekas & buku kuliah khusus mahasiswa. Lihat di web, pilih barangnya, dan selesaikan transaksi instan lewat WhatsApp!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#katalog" class="bg-white text-emerald-700 font-bold px-8 py-3.5 rounded-full shadow-lg hover:bg-emerald-50 transition transform hover:-translate-y-0.5 text-center">
+                    🛒 Jelajahi Katalog (Beli)
+                </a>
+                <a href="#titip-jual" class="bg-transparent border-2 border-white text-white font-bold px-8 py-3.5 rounded-full hover:bg-white/10 transition transform hover:-translate-y-0.5 text-center">
+                    📦 Saya Mau Jual Barang
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- VALUE PROPOSITION (KENAPA OPER?) -->
+    <section class="max-w-6xl mx-auto py-16 px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 text-center">
+                <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center mx-auto mb-4 text-brandHijau font-bold text-xl">⚡</div>
+                <h3 class="text-xl font-bold text-brandHijau mb-2">Zero-Friction</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Tanpa ribet bikin akun atau download aplikasi. Cukup pilih barang di katalog web dan langsung terhubung ke WhatsApp AI kami.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 text-center">
+                <div class="w-12 h-12 bg-sky-100 rounded-xl flex items-center justify-center mx-auto mb-4 text-brandBiruMuda font-bold text-xl">🔍</div>
+                <h3 class="text-xl font-bold text-brandHijau mb-2">Transparansi Grade</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Kondisi barang dijamin jujur! Semua produk dinilai langsung oleh tim kurator dengan kejelasan Grade A, B, atau C.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 text-center">
+                <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center mx-auto mb-4 text-brandHijau font-bold text-xl">🤝</div>
+                <h3 class="text-xl font-bold text-brandHijau mb-2">Hyperlocal & Aman</h3>
+                <p class="text-slate-500 text-sm leading-relaxed">Transaksi sesama mahasiswa di lingkungan kampus. Aman dari penipuan karena menggunakan sistem verifikasi KTM.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 1: KATALOG UNTUK PEMBELI -->
+    <main id="katalog" class="max-w-6xl mx-auto py-12 px-6">
+        <div class="text-center mb-12">
+            <span class="text-xs font-bold uppercase tracking-widest text-brandBiruMuda bg-sky-50 px-3 py-1 rounded-full">Untuk Pembeli</span>
+            <h2 class="text-3xl font-black text-brandHijau mt-2">Katalog Barang Terkini</h2>
+            <p class="text-slate-500 mt-2">Klik tombol WA pada barang untuk langsung memesan dan bayar via QRIS.</p>
+        </div>
+
+        <!-- Grid Produk -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Produk 1 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 relative flex flex-col group hover:shadow-md transition">
+                <span class="absolute top-4 left-4 z-10 text-xs font-bold text-white bg-emerald-500 px-3 py-1.5 rounded-full shadow-sm">Grade A (85-99%)</span>
+                <div class="w-full aspect-[4/3] bg-slate-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=600&q=80" alt="Buku Bisnis" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-slate-800 mb-1">Buku Pemasaran Bisnis Ed.13</h3>
+                    <p class="text-xl font-black text-brandHijau mb-3">Rp 45.000</p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 flex-grow">Kondisi sangat baik seperti baru, bebas coretan, halaman lengkap, dan sampul masih rapi.</p>
+                    <a href="https://wa.me/6285173416684?text=Halo%20OPER!%20Saya%20mau%20BELI%20*Buku%20Pemasaran%20Bisnis%20Ed.13*%20(Grade%20A%20-%20Rp%2045.000).%20Bagaimana%20proses%20selanjutnya?" target="_blank" class="w-full bg-green-500 text-white text-center font-bold py-3 rounded-xl hover:bg-green-600 transition flex items-center justify-center gap-2">
+                        💬 Chat via WA (Beli)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 relative flex flex-col group hover:shadow-md transition">
+                <span class="absolute top-4 left-4 z-10 text-xs font-bold text-white bg-sky-400 px-3 py-1.5 rounded-full shadow-sm">Grade B (70-84%)</span>
+                <div class="w-full aspect-[4/3] bg-slate-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1530018607912-eff2df11a76e?auto=format&fit=crop&w=600&q=80" alt="Meja Belajar" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-slate-800 mb-1">Meja Lipat Belajar Kayu</h3>
+                    <p class="text-xl font-black text-brandHijau mb-3">Rp 35.000</p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 flex-grow">Kondisi fisik layak pakai, terdapat lecet pemakaian wajar di sudut kaki, struktur meja tetap kokoh.</p>
+                    <a href="https://wa.me/6285173416684?text=Halo%20OPER!%20Saya%20mau%20BELI%20*Meja%20Lipat%20Belajar%20Kayu*%20(Grade%20B%20-%20Rp%2035.000).%20Bagaimana%20proses%20selanjutnya?" target="_blank" class="w-full bg-green-500 text-white text-center font-bold py-3 rounded-xl hover:bg-green-600 transition flex items-center justify-center gap-2">
+                        💬 Chat via WA (Beli)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 relative flex flex-col group hover:shadow-md transition">
+                <span class="absolute top-4 left-4 z-10 text-xs font-bold text-white bg-slate-400 px-3 py-1.5 rounded-full shadow-sm">Grade C (50-69%)</span>
+                <div class="w-full aspect-[4/3] bg-slate-200 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1618945596655-321307b0bebf?auto=format&fit=crop&w=600&q=80" alt="Kipas Angin" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg text-slate-800 mb-1">Kipas Angin Maspion Kecil</h3>
+                    <p class="text-xl font-black text-brandHijau mb-3">Rp 60.000</p>
+                    <p class="text-slate-500 text-sm leading-relaxed mb-6 flex-grow">Semua mode kecepatan berfungsi normal. Fisik berdebu sedikit dan ada goresan halus bekas pemakaian lama kosan.</p>
+                    <a href="https://wa.me/6285173416684?text=Halo%20OPER!%20Saya%20mau%20BELI%20*Kipas%20Angin%20Maspion*%20(Grade%20C%20-%20Rp%2060.000).%20Bagaimana%20proses%20selanjutnya?" target="_blank" class="w-full bg-green-500 text-white text-center font-bold py-3 rounded-xl hover:bg-green-600 transition flex items-center justify-center gap-2">
+                        💬 Chat via WA (Beli)
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- SECTION 2: BANNER KHUSUS UNTUK PENJUAL -->
+    <section id="titip-jual" class="bg-white py-20 px-6 border-t border-b border-slate-100">
+        <div class="max-w-4xl mx-auto bg-gradient-to-r from-sky-50 to-emerald-50 p-8 md:p-12 rounded-3xl border border-sky-100 shadow-sm flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="max-w-xl text-center md:text-left">
+                <span class="text-xs font-bold uppercase tracking-widest text-brandHijau bg-emerald-100 px-3 py-1 rounded-full">Untuk Penjual</span>
+                <h2 class="text-2xl md:text-3xl font-black text-brandHijau mt-3 mb-4">Mau Kosan Bersih Sekaligus Dapet Cuan Instan?</h2>
+                <p class="text-slate-600 text-sm md:text-base leading-relaxed">
+                    Jangan biarkan barang kos atau buku kuliah bekas menumpuk tidak terpakai. Cukup kirimkan foto & detail barangmu ke WhatsApp OPER, tim ahli kami akan menentukan grade dan otomatis memasarkannya di katalog web ini!
+                </p>
+            </div>
+            <div class="w-full md:w-auto flex-shrink-0">
+                <a href="https://wa.me/6285173416684?text=Halo%20OPER!%20Saya%20ingin%20TITIP%20JUAL%20barang%20kos/buku%20kuliah%20saya.%20Mohon%20infokan%20format%20pengiriman%20foto%20dan%20detailnya." target="_blank" class="block w-full text-center bg-brandHijau text-white font-bold px-8 py-4 rounded-xl shadow-md hover:bg-brandHijauHover transition whitespace-nowrap">
+                    🚀 Mulai Jual Barang (Kirim Foto via WA)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-brandHijau text-white text-center py-8 px-6 text-sm opacity-95">
+        <p class="mb-2">&copy; 2026 OPER - Universitas Wanita Internasional. All Rights Reserved.</p>
+        <p class="text-emerald-200/70 font-light">Mari bangun ekonomi sirkular kampus: lihat di website, selesaikan lewat chat.</p>
+    </footer>
+
+</body>
+</html>
